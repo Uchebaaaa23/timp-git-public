@@ -7,6 +7,7 @@ function checkPassword(pwd) {
     }
     return 'Допустимый';
 }
+// Проверка надёжности пароля
 
 
 document.getElementById('pwd').addEventListener('input', (e) => {
